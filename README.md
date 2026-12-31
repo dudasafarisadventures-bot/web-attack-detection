@@ -21,4 +21,4 @@ detect.sh searches the Apache access log. Output: matokeo.txt
 ## Limitations
 - The script does not check time windows
 - It detects only a few SQL injection patterns
-- False positives have not been tested yet
+- Tested false positives: v1 flagged a normal search (boys and girls with an apostrophe). v2 requires an equals sign after or, and. Trade-off: attacks without an equals sign are missed.

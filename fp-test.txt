@@ -1,0 +1,5 @@
+== SQL Injection ==
+::1 - - [31/Dec/2026:14:31:45 +0300] "GET /?id=1'%20OR%20'1'='1 HTTP/1.1" 200 10958 "-" "curl/8.21.0"
+127.0.0.1 - - [31/Dec/2026:15:25:04 +0300] "GET /?q=boys'+and+girls HTTP/1.1" 200 10958 "-" "curl/8.21.0"
+== Scanning (404 tano au zaidi) ==
+::1 5
